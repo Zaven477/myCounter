@@ -65,6 +65,7 @@ export const AppData = () => {
       <button onClick={refetch}>Обновить</button>
       <span>ok</span>
       <div>ella</div>
+      <button>Click</button>
     </div>
   );
 };
